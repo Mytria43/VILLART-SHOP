@@ -1,0 +1,9 @@
+{
+  "name": "VILLART Online Shopping",
+  "short_name": "VILLART",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6d28d9",
+  "description": "VILLART — clothing, footwear and gifts."
+}

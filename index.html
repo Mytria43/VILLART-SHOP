@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#6d28d9"><meta name="description" content="VILLART — clothing, footwear and gifts">
+<title>VILLART | Online Shopping</title><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">V</span><span>VILLART</span></a>
+  <div class="head-actions"><button class="owner-button" id="ownerToggle">Admin</button><button class="cart-button" id="cartToggle">Cart <span id="cartCount">0</span></button></div>
+</header>
+<section class="hero"><div><p class="eyebrow">FRESH FINDS • GREAT PRICES</p><h1>Find something<br><em>you’ll love.</em></h1><p>Clothing, footwear and gifts — all in one place.</p><a class="hero-cta" href="#products">Shop now <span>→</span></a></div><div class="hero-art" aria-hidden="true"><span>✦</span><b>STYLE<br>YOUR<br>DAY</b><i>✳</i></div></section>
+<main>
+<section class="toolbar" id="products"><div><p class="eyebrow">OUR COLLECTION</p><h2>Shop products</h2></div><input id="search" type="search" placeholder="Search products…" aria-label="Search products"></section>
+<nav class="categories"><button class="chip active" data-category="All">All</button><button class="chip" data-category="Clothing">Clothing</button><button class="chip" data-category="Footwear">Footwear</button><button class="chip" data-category="Gifts">Gifts</button></nav>
+<div id="storeStatus" class="status">Connecting to VILLART catalogue…</div>
+<section id="productGrid" class="product-grid"></section>
+<section class="admin" id="adminSection">
+  <details id="adminDetails"><summary>VILLART owner dashboard</summary>
+    <div id="loginArea">
+      <p class="hint">Sign in with the administrator account created in Firebase Console.</p>
+      <form id="loginForm" class="login-form"><input id="adminEmail" type="email" required autocomplete="username" placeholder="Admin email"><input id="adminPassword" type="password" required autocomplete="current-password" placeholder="Password"><button class="primary" type="submit">Secure admin login</button></form>
+      <p id="loginMessage" class="hint" role="status"></p>
+    </div>
+    <div id="dashboard" hidden>
+      <div class="dashboard-head"><div><b>Signed in as <span id="adminIdentity"></span></b><p class="hint">Products added here sync to all customers.</p></div><button id="logoutButton" class="secondary">Log out</button></div>
+      <form id="productForm" class="admin-form">
+        <input id="pName" required maxlength="90" placeholder="Product name"><input id="pPrice" required type="number" min="1" step="1" placeholder="Price (₹)">
+        <select id="pCategory"><option>Clothing</option><option>Footwear</option><option>Gifts</option></select>
+        <input id="pImage" type="url" placeholder="Product image URL (https://…)"><button class="primary" type="submit">Add product</button>
+      </form>
+      <p id="adminMessage" class="hint" role="status"></p><div id="adminList"></div>
+    </div>
+  </details>
+</section>
+</main>
+<footer><strong>VILLART</strong><p>Clothing • Footwear • Gifts</p><small>Orders via WhatsApp: +91 7008753840</small></footer>
+<div id="cartPanel" class="cart-panel" aria-hidden="true"><div class="cart-head"><h2>Your cart</h2><button id="closeCart">✕</button></div><div id="cartItems"></div><div class="cart-total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+<form id="checkoutForm"><input id="customerName" required placeholder="Your name"><input id="customerPhone" required inputmode="tel" placeholder="Mobile number"><textarea id="customerAddress" required placeholder="Delivery address"></textarea><button class="primary wide" type="submit">Place order on WhatsApp</button></form><p class="hint">Your order details will open in WhatsApp. Payment is arranged directly with the shop.</p></div><div id="scrim" class="scrim"></div>
+<script type="module" src="app.js"></script>
+</body></html>

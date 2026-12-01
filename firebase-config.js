@@ -1,4 +1,4 @@
-const firebaseConfig = {
+export const firebaseConfig = {
   apiKey: "AIzaSyD2WGwHLrPOgQwZR6i4cQCJ6jvB8ityy7s",
   authDomain: "villart-c568e.firebaseapp.com",
   projectId: "villart-c568e",
